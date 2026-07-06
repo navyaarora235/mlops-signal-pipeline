@@ -1,0 +1,10 @@
+[2026-07-06 17:57:52] INFO: Job started.
+[2026-07-06 17:57:52] INFO: Loading configuration file from: config.yaml
+[2026-07-06 17:57:52] INFO: Config loaded + validated successfully (seed=42, window=5, version='v1')
+[2026-07-06 17:57:52] INFO: Deterministic random seed set to: 42
+[2026-07-06 17:57:52] INFO: Loading dataset from: data.csv
+[2026-07-06 17:57:52] INFO: Rows loaded: 10000
+[2026-07-06 17:57:52] INFO: Computing rolling mean using window size: 5
+[2026-07-06 17:57:52] INFO: Generating binary trading signals (close vs rolling mean)
+[2026-07-06 17:57:52] INFO: Metrics summary computed: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 103, 'seed': 42, 'status': 'success'}
+[2026-07-06 17:57:52] INFO: Job end. Status: success
